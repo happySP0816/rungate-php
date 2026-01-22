@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <defaultDocument>
+            <files>
+               
+            </files>
+        </defaultDocument>
+        <handlers>
+            <add name="FASTCGI" path="*.php" verb="*" modules="FastCgiModule" scriptProcessor="C:\PHP\php-cgi.exe" resourceType="File" />
+        </handlers>
+    </system.webServer>
+</configuration>
